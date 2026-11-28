@@ -20,4 +20,4 @@ Anything a local user can already see with `/proc`, `nvidia-smi`, `docker ps`, a
 
 ## Reporting
 
-Open a GitHub issue on this repository for security reports that do not include secrets. Do not attach logs that contain private host data.
+For a private security report, use the email address in the [studio security policy](https://github.com/ShadowfetchStudio/.github/blob/main/SECURITY.md). Open a GitHub issue for a non-sensitive report. Do not attach logs that contain private host data.
